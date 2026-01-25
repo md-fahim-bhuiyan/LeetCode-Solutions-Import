@@ -1,0 +1,17 @@
+class Solution:
+  def minimumWhiteTiles(
+      self,
+      floor: str,
+      numCarpets: int,
+      carpetLen: int,
+  ) -> int:
+    MAX = 1000
+    @functools.lru_cache(None)
+    def dp(i: int, j: int) -> int:
+      if j < 0:
+        return MAX
+      if i >= len(floor):
+        return 0
+      return min(dp(i + carpetLen, j - 1),
+                 dp(i + 1, j) + int(floor[i]))
+    return dp(0, numCarpets)
