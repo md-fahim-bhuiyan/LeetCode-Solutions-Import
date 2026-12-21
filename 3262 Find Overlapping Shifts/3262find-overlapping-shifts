@@ -1,0 +1,26 @@
+import pandas as pd
+
+def find_overlapping_shifts(employee_shifts: pd.DataFrame) -> pd.DataFrame:
+    
+    # Self join on employee_id
+    pairs = employee_shifts.merge(
+        employee_shifts,
+        on = "employee_id",
+        suffixes = ("_a", "_b")
+    )
+
+    # Keep only overlapping shift pairs
+    overlaps = pairs[
+        (pairs["start_time_a"] < pairs["end_time_b"]) &
+        (pairs["start_time_b"] < pairs["end_time_a"]) &
+        (pairs["start_time_a"] < pairs["start_time_b"])
+    ]
+
+    # Count overlapping pairs for each employee
+    result = (
+        overlaps.groupby("employee_id")
+            .size()
+            .reset_index(name = "overlapping_shifts")
+    )
+
+    return result
