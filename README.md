@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0027-remove-element) |
+| [0040-combination-sum-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0040-combination-sum-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -49,4 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
