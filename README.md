@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0013-roman-to-integer) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
 ## Math
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0013-roman-to-integer) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
 ## Sorting
 |  |
 | ------- |
@@ -43,4 +45,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0029-divide-two-integers) |
+## Sliding Window
+|  |
+| ------- |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
 <!---LeetCode Topics End-->
