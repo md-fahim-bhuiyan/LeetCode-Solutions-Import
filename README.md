@@ -13,4 +13,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0011-container-with-most-water) |
+## Hash Table
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0012-integer-to-roman) |
+## Math
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0012-integer-to-roman) |
+## String
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0012-integer-to-roman) |
 <!---LeetCode Topics End-->
