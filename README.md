@@ -5,10 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0018-4sum) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0011-container-with-most-water) |
+| [0018-4sum](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0018-4sum) |
 ## Greedy
 |  |
 | ------- |
@@ -28,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0013-roman-to-integer) |
+## Sorting
+|  |
+| ------- |
+| [0018-4sum](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
