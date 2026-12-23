@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0044-wildcard-matching](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0044-wildcard-matching) |
+| [0257-binary-tree-paths](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0257-binary-tree-paths) |
 | [2262-total-appeal-of-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2262-total-appeal-of-a-string) |
 ## Sorting
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0040-combination-sum-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0047-permutations-ii) |
+| [0257-binary-tree-paths](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0257-binary-tree-paths) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -74,4 +76,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0237-delete-node-in-a-linked-list) |
+## Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0257-binary-tree-paths) |
+## Depth-First Search
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0257-binary-tree-paths) |
+## Binary Tree
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
