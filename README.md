@@ -70,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0044-wildcard-matching) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
