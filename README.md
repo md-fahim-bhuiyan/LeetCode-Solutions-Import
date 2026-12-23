@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0258-add-digits) |
 | [0264-ugly-number-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0342-power-of-four) |
 ## String
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0029-divide-two-integers) |
 | [0260-single-number-iii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0342-power-of-four) |
 ## Sliding Window
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0044-wildcard-matching) |
+| [0342-power-of-four](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0342-power-of-four) |
 ## Linked List
 |  |
 | ------- |
