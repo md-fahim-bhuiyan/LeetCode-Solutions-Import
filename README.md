@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0027-remove-element) |
 | [0040-combination-sum-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0047-permutations-ii) |
+| [0260-single-number-iii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0260-single-number-iii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0029-divide-two-integers) |
+| [0260-single-number-iii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0260-single-number-iii) |
 ## Sliding Window
 |  |
 | ------- |
