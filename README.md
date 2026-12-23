@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 | [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
+| [1762-buildings-with-an-ocean-view](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1762-buildings-with-an-ocean-view) |
 ## Two Pointers
 |  |
 | ------- |
@@ -123,8 +124,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
+| [1762-buildings-with-an-ocean-view](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1762-buildings-with-an-ocean-view) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
+| [1762-buildings-with-an-ocean-view](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1762-buildings-with-an-ocean-view) |
 <!---LeetCode Topics End-->
