@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [2262-total-appeal-of-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
 | ------- |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0044-wildcard-matching](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0044-wildcard-matching) |
+| [2262-total-appeal-of-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2262-total-appeal-of-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0044-wildcard-matching) |
+| [2262-total-appeal-of-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2262-total-appeal-of-a-string) |
 ## Recursion
 |  |
 | ------- |
