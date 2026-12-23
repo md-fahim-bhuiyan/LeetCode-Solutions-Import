@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 | [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
 | [1762-buildings-with-an-ocean-view](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1762-buildings-with-an-ocean-view) |
+| [2345-finding-the-number-of-visible-mountains](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2345-finding-the-number-of-visible-mountains) |
 ## Two Pointers
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0047-permutations-ii) |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
+| [2345-finding-the-number-of-visible-mountains](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2345-finding-the-number-of-visible-mountains) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -125,9 +127,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
 | [1762-buildings-with-an-ocean-view](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1762-buildings-with-an-ocean-view) |
+| [2345-finding-the-number-of-visible-mountains](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2345-finding-the-number-of-visible-mountains) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
 | [1762-buildings-with-an-ocean-view](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1762-buildings-with-an-ocean-view) |
+| [2345-finding-the-number-of-visible-mountains](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2345-finding-the-number-of-visible-mountains) |
 <!---LeetCode Topics End-->
