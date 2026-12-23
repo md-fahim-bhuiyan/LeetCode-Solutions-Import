@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0047-permutations-ii) |
 | [0260-single-number-iii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
+| [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -118,4 +119,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
+## Stack
+|  |
+| ------- |
+| [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
 <!---LeetCode Topics End-->
