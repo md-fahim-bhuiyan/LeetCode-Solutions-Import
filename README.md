@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0047-permutations-ii) |
 | [0260-single-number-iii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0264-ugly-number-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 | [2262-total-appeal-of-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0029-divide-two-integers) |
 | [0258-add-digits](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0258-add-digits) |
 | [0264-ugly-number-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -53,11 +56,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0047-permutations-ii) |
+| [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0029-divide-two-integers) |
 | [0260-single-number-iii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 ## Sliding Window
 |  |
 | ------- |
@@ -106,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0264-ugly-number-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
