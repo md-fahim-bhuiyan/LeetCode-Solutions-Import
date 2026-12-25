@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0672-bulb-switcher-ii) |
 ## String
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0672-bulb-switcher-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0257-binary-tree-paths) |
+| [0672-bulb-switcher-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0672-bulb-switcher-ii) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0742-closest-leaf-in-a-binary-tree) |
 ## Binary Tree
 |  |
@@ -145,5 +148,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0672-bulb-switcher-ii) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0742-closest-leaf-in-a-binary-tree) |
 <!---LeetCode Topics End-->
