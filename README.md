@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1063-number-of-valid-subarrays](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1063-number-of-valid-subarrays) |
 | [1762-buildings-with-an-ocean-view](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1762-buildings-with-an-ocean-view) |
 | [2345-finding-the-number-of-visible-mountains](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2345-finding-the-number-of-visible-mountains) |
+| [3842-toggle-light-bulbs](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 | [2262-total-appeal-of-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2262-total-appeal-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0047-permutations-ii) |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
 | [2345-finding-the-number-of-visible-mountains](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2345-finding-the-number-of-visible-mountains) |
+| [3842-toggle-light-bulbs](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -117,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0258-add-digits) |
+| [3842-toggle-light-bulbs](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
