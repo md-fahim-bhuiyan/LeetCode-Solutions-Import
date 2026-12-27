@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0342-power-of-four) |
 | [0672-bulb-switcher-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0044-wildcard-matching) |
 | [0257-binary-tree-paths](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0257-binary-tree-paths) |
 | [2262-total-appeal-of-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2262-total-appeal-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0258-add-digits) |
 | [3842-toggle-light-bulbs](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
