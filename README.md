@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1762-buildings-with-an-ocean-view](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1762-buildings-with-an-ocean-view) |
 | [2345-finding-the-number-of-visible-mountains](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2345-finding-the-number-of-visible-mountains) |
 | [3842-toggle-light-bulbs](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -157,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0672-bulb-switcher-ii) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0742-closest-leaf-in-a-binary-tree) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
