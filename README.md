@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1762-buildings-with-an-ocean-view](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1762-buildings-with-an-ocean-view) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2345-finding-the-number-of-visible-mountains](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2345-finding-the-number-of-visible-mountains) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2473-minimum-cost-to-buy-apples) |
 | [3842-toggle-light-bulbs](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0264-ugly-number-ii) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2473-minimum-cost-to-buy-apples) |
 ## Binary Search
 |  |
 | ------- |
@@ -169,4 +171,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [2473-minimum-cost-to-buy-apples](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2473-minimum-cost-to-buy-apples) |
+## Shortest Path
+|  |
+| ------- |
+| [2473-minimum-cost-to-buy-apples](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2473-minimum-cost-to-buy-apples) |
 <!---LeetCode Topics End-->
