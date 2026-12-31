@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1791-find-center-of-star-graph) |
 | [2473-minimum-cost-to-buy-apples](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2473-minimum-cost-to-buy-apples) |
 ## Shortest Path
 |  |
