@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0264-ugly-number-ii](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0268-missing-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2262-total-appeal-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3842-toggle-light-bulbs) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0044-wildcard-matching](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0044-wildcard-matching) |
 | [0257-binary-tree-paths](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/0257-binary-tree-paths) |
+| [1796-second-largest-digit-in-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/2262-total-appeal-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/md-fahim-bhuiyan/LeetCode-Solutions-Import/tree/master/3894-traffic-signal-color) |
